@@ -2,7 +2,7 @@
   RapidAuth: End-to-End Document Integrity System for Academic Credentials
 </h1>
 
-# 📌 Project Description
+#  Project Description
 
 RapidAuth is a blockchain-based credential verification platform that enables educational institutions to issue tamper-proof digital documents as verifiable claims on the Algorand blockchain.
 
@@ -17,7 +17,7 @@ Across all college-issued credentials.
 
 ---
 
-# 🚨 The Problem
+#  The Problem
 
 Educational institutions face a credential crisis:
 
@@ -27,7 +27,7 @@ Educational institutions face a credential crisis:
 - Fake documents cost Indian companies an estimated ₹1,200 crore annually.
 - College staff spend 40–50% of their time handling verification requests.
 
-### ❌ Existing Solutions Fail
+###  Existing Solutions Fail
 
 - DigiLocker excludes college-level issuance.
 - Academic ERPs lack external verification capability.
@@ -36,7 +36,7 @@ Educational institutions face a credential crisis:
 
 ---
 
-# 🌐 Live Demo URL
+#  Live Demo URL
  
 https://rapid-auth-two.vercel.app/
 
@@ -44,7 +44,7 @@ Deployed backend link:
 
 ---
 
-# 🎥 LinkedIn Demo Video URL
+#  LinkedIn Demo Video URL
 
 https://www.linkedin.com/posts/kirthi-jc-5390b8310_algorand-blockchain-hackathon-activity-7430438559108591616-o1fX?utm_source=share&utm_medium=member_desktop&rcm=ACoAAE8Jc_0BdkNohj9rAORVrI-zgYlOtl6x5DE
 
@@ -57,7 +57,7 @@ https://www.linkedin.com/posts/kirthi-jc-5390b8310_algorand-blockchain-hackathon
 
 ---
 
-# 🏗 Architecture Overview
+#  Architecture Overview
 
 ![alt text](docs/images/image.png)
 
@@ -68,13 +68,13 @@ RapidAuth follows a hybrid Web3 architecture combining **Algorand blockchain**, 
 # 🔗 Smart Contract (Algorand Testnet)
 
 
-## 📜 Core Smart Contract Functions
+##  Core Smart Contract Functions
 
-### ✅ Issuer Whitelist
+###  Issuer Whitelist
 Only pre-approved wallet addresses can mint claims.  
 Prevents unauthorized document creation.
 
-### ✅ Claim Minting
+###  Claim Minting
 Stores the following on-chain:
 - Document hash
 - Metadata
@@ -86,19 +86,19 @@ Stores the following on-chain:
 
 Ensures tamper-proof academic credentials.
 
-### ✅ Revoke System
+###  Revoke System
 - Updates on-chain status to **"revoked"**
 - Mandatory reason code (e.g., fraudulent, error, disciplinary)
 - Records timestamp + revoker address
 
 Ensures transparent invalidation.
 
-### ✅ Superseding
+### Superseding
 - Marks old documents as **"superseded"**
 - Links to new version
 - Preserves full version history
 
-### ✅ Audit Events
+###  Audit Events
 - Emits ARC-4 events for every state change:
   - Issuance
   - Revocation
@@ -107,31 +107,31 @@ Ensures transparent invalidation.
 
 ---
 
-# 💻 Frontend (React + TypeScript)
+# Frontend (React + TypeScript)
 
-### 🔄 Generated Client
+###  Generated Client
 AlgoKit generates a typed client from the ARC-56 ABI for type-safe contract calls.
 
-### 👛 Wallet Integration
+###  Wallet Integration
 Pera Wallet Connect for issuers (whitelisted addresses only).
 
-### 🔐 Authentication
+###  Authentication
 Firebase Auth (Email + OTP) for students — no wallet required.
 
-### 🗄 Storage
+###  Storage
 - Firebase Firestore → Student profiles & visibility settings
 - IPFS (Pinata) → Document files
 
-### 🔎 Indexer
+###  Indexer
 Algorand Indexer for efficient claim retrieval without direct contract calls.
 
 ---
 
-# ✨ Key Features Implemented
+#  Key Features Implemented
 
 ---
 
-## 1️⃣ Zero-Friction Student Access (No Crypto Knowledge Required)
+##  Zero-Friction Student Access (No Crypto Knowledge Required)
 
 - Students log in with college email + OTP.
 - No wallets or seed phrases required.
@@ -140,21 +140,21 @@ Algorand Indexer for efficient claim retrieval without direct contract calls.
 
 ---
 
-## 2️⃣ Complete Document Lifecycle with Visual Status Badges
+##  Complete Document Lifecycle with Visual Status Badges
 
 Each document clearly displays:
 
-- 🟢 **Active** – Currently valid  
-- 🟡 **Expiring Soon** – Within 30 days  
-- 🔴 **Expired** – Past expiry date  
-- ❌ **Revoked** – Permanently invalidated (reason on hover)  
-- 🔁 **Superseded** – Newer version exists (linked)
+-  **Active** – Currently valid  
+-  **Expiring Soon** – Within 30 days  
+-  **Expired** – Past expiry date  
+-  **Revoked** – Permanently invalidated (reason on hover)  
+-  **Superseded** – Newer version exists (linked)
 
 Provides instant clarity for students and verifiers.
 
 ---
 
-## 3️⃣ Revocation with Reasons & Full Audit Trail
+##  Revocation with Reasons & Full Audit Trail
 
 - Issuers must provide reason when revoking.
 - All actions logged with timestamp + actor.
@@ -163,7 +163,7 @@ Provides instant clarity for students and verifiers.
 
 ---
 
-## 4️⃣ Version History (Superseded Documents)
+##  Version History (Superseded Documents)
 
 - Updated documents create a new version.
 - Old document marked as superseded.
@@ -172,7 +172,7 @@ Provides instant clarity for students and verifiers.
 
 ---
 
-## 5️⃣ Email-Based Document Sharing
+##  Email-Based Document Sharing
 
 - Students share documents using recruiter email.
 - Recruiters receive time-limited, single-use magic link.
@@ -180,7 +180,7 @@ Provides instant clarity for students and verifiers.
 
 ---
 
-## 6️⃣ QR Code Sharing (In-Person Verification)
+##  QR Code Sharing (In-Person Verification)
 
 - Generate time-limited signed QR codes.
 - Expiry options: 1h / 24h / 7d.
@@ -189,7 +189,7 @@ Provides instant clarity for students and verifiers.
 
 ---
 
-## 7️⃣ Granular Privacy Controls
+##  Granular Privacy Controls
 
 - Toggle visibility per document.
 - Only visible documents appear in shares.
@@ -197,9 +197,9 @@ Provides instant clarity for students and verifiers.
 
 ---
 
-## 8️⃣ Hybrid Architecture (Blockchain + Database + IPFS)
+##  Hybrid Architecture (Blockchain + Database + IPFS)
 
-### 🔐 Blockchain (Algorand)
+###  Blockchain (Algorand)
 Stores:
 - Document hashes
 - Issuer identity
@@ -208,7 +208,7 @@ Stores:
 
 Tamper-proof & gas-efficient.
 
-### ⚡ Database (Firebase)
+###  Database (Firebase)
 Stores:
 - Student profiles
 - Visibility settings
@@ -216,7 +216,7 @@ Stores:
 
 Fast querying & flexible UI logic.
 
-### 📦 IPFS
+###  IPFS
 Stores:
 - Encrypted document files
 - Content-addressed & decentralized
@@ -225,7 +225,7 @@ Best of all worlds: **Security + Speed + Privacy**
 
 ---
 
-## 9️⃣ Post-Quantum Readiness (Future-Proof)
+##  Post-Quantum Readiness (Future-Proof)
 
 Built on Algorand — the only blockchain with quantum-secure Falcon signatures.
 
@@ -233,7 +233,7 @@ Ensures long-term document trust even in a post-quantum world.
 
 ---
 
-## 🔟 College-Friendly Admin Panel
+## College-Friendly Admin Panel
 
 - Issuers connect via Pera Wallet (whitelisted).
 - Simple interface for document issuance.
@@ -241,7 +241,7 @@ Ensures long-term document trust even in a post-quantum world.
 
 ---
 
-# 🛠 Tech Stack
+#  Tech Stack
 
 ### Blockchain
 - Algorand (Testnet)
@@ -266,12 +266,12 @@ Ensures long-term document trust even in a post-quantum world.
 
 # ⚙ Installation & Setup
 
-## ✅ Prerequisites
+##  Prerequisites
 
 - Node.js (v18+)
 - Git
 
-## 🚀 Installation Steps
+##  Installation Steps
 
 1. Clone the repository  
 2. Install frontend dependencies and start dev server  
@@ -284,22 +284,22 @@ Ensures long-term document trust even in a post-quantum world.
 
 ---
 
-## 👥 Demo Personas
+##  Demo Personas
 
-### 🏛 Authority
+### Authority
 - Requires Pera Wallet connection
 
-### 🎓 Student
+### Student
 - Email: `ravi@campusvault.ai`
 - OTP: `123456`
 
-### 🏢 Recruiter
+###  Recruiter
 - Email: `hr@campusvault.ai`
 - OTP: `123456`
 
 ---
 
-# 📖 Usage Guide
+#  Usage Guide
 
 1. Start as the university authority using pera wallet
 ![alt text](docs/images/image-1.png)
@@ -327,7 +327,7 @@ Ensures long-term document trust even in a post-quantum world.
 
 ---
 
-# ⚠ Known Limitations
+#  Known Limitations
 
 ### 1. Email Service Simulation
 Magic links are simulated (console logs only).
@@ -379,40 +379,4 @@ Claims cannot transfer across institutions.
 
 ---
 
-# 👨‍💻 Team Members & Roles
-
-## Harshitha – Frontend Developer
-- Student dashboard
-- Issuer interface
-- Verifier page
-- QR integration
-- Frontend-backend integration
-
-## Kirthi JC – Smart Contract Engineer
-- Algopy (ARC-4) contract development
-- AlgoKit setup
-- Pera Wallet integration
-- Whitelist implementation
-- Testnet deployment
-
-## Chandan – Security Engineer
-- STRIDE threat modeling
-- Rate limiting
-- Audit trail implementation
-- Security headers
-- Documentation
-
-## Pavan – Backend Developer
-- Firebase integration
-- IPFS (Pinata)
-- Email simulation
-- API development
-- System integration
-
----
-
-<h1 align="center">🏆 RapidAuth 2026</h1>
-
-<p align="center">
-  Built to set the new industry standard for enterprise-grade credential security.
-</p>
+ 
